@@ -166,7 +166,7 @@ export function ContactSection() {
               Back to top
             </a>
             <p className="text-center text-muted-foreground">
-              © 2026 Sanjay Santhanam.
+              © 2027 Sanjay Santhanam.
             </p>
           </motion.footer>
         </div>
